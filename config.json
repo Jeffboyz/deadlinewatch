@@ -1,0 +1,1 @@
+{"fetch_retries":2,"fetch_timeout_seconds":20,"max_llm_calls":20,"max_pages":10,"max_runtime_seconds":600,"retry_backoff_seconds":2}

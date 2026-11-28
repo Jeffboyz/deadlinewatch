@@ -1,0 +1,70 @@
+{
+  "events": [
+    {
+      "name": "Code freeze",
+      "organizer": "",
+      "deadline_text": "November 30, 2026",
+      "deadline_iso": "2026-11-30",
+      "prize": "",
+      "url": "https://www.agentwarehack.com/llms.txt",
+      "source": "https://www.agentwarehack.com/llms.txt",
+      "last_verified": "2026-11-28T00:43:14Z"
+    },
+    {
+      "name": "🩸 MIDNIGHT HORROR JAM #1",
+      "organizer": "",
+      "deadline_text": "2026-12-04",
+      "deadline_iso": "2026-12-04",
+      "prize": "",
+      "url": "https://itch.io/jam/-midnight-horror-jam-1-",
+      "source": "https://itch.io/jam/-midnight-horror-jam-1-",
+      "last_verified": "2026-11-28T00:43:14Z"
+    },
+    {
+      "name": "​🎮 RESET! – New Year's Game Jam 🎆",
+      "organizer": "",
+      "deadline_text": "2027-01-15",
+      "deadline_iso": "2027-01-15",
+      "prize": "",
+      "url": "https://itch.io/jam/-reset-new-years-game-jam-",
+      "source": "https://itch.io/jam/-reset-new-years-game-jam-",
+      "last_verified": "2026-11-28T00:43:14Z"
+    },
+    {
+      "name": "1-BIT JAM 19 + Prizes",
+      "organizer": "",
+      "deadline_text": "2027-05-03",
+      "deadline_iso": "2027-05-03",
+      "prize": "",
+      "url": "https://itch.io/jam/1-bit-jam-19",
+      "source": "https://itch.io/jam/1-bit-jam-19",
+      "last_verified": "2026-11-28T00:43:14Z"
+    }
+  ],
+  "changelog": [
+    {
+      "ts": "2026-11-28T00:43:14Z",
+      "kind": "new",
+      "name": "Code freeze",
+      "deadline_iso": "2026-11-30"
+    },
+    {
+      "ts": "2026-11-28T00:43:14Z",
+      "kind": "new",
+      "name": "🩸 MIDNIGHT HORROR JAM #1",
+      "deadline_iso": "2026-12-04"
+    },
+    {
+      "ts": "2026-11-28T00:43:14Z",
+      "kind": "new",
+      "name": "​🎮 RESET! – New Year's Game Jam 🎆",
+      "deadline_iso": "2027-01-15"
+    },
+    {
+      "ts": "2026-11-28T00:43:14Z",
+      "kind": "new",
+      "name": "1-BIT JAM 19 + Prizes",
+      "deadline_iso": "2027-05-03"
+    }
+  ]
+}
