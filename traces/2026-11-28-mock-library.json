@@ -1,0 +1,38 @@
+{
+  "changelog": [
+    {
+      "ts": "2026-11-27T18:18:08Z",
+      "kind": "new",
+      "name": "Open Data Builders Challenge",
+      "deadline_iso": "2026-12-18"
+    },
+    {
+      "ts": "2026-11-27T18:18:08Z",
+      "kind": "new",
+      "name": "Winter Code Sprint",
+      "deadline_iso": "2027-01-09"
+    }
+  ],
+  "events": [
+    {
+      "name": "Open Data Builders Challenge",
+      "organizer": "",
+      "deadline_text": "December 18, 2026",
+      "deadline_iso": "2026-12-18",
+      "prize": "$5,000",
+      "url": "https://example.com/listings/clean",
+      "source": "https://example.com/listings/clean",
+      "last_verified": "2026-11-27T18:18:08Z"
+    },
+    {
+      "name": "Winter Code Sprint",
+      "organizer": "",
+      "deadline_text": "January 9, 2027",
+      "deadline_iso": "2027-01-09",
+      "prize": "$2,000",
+      "url": "https://example.com/listings/clean",
+      "source": "https://example.com/listings/clean",
+      "last_verified": "2026-11-27T18:18:08Z"
+    }
+  ]
+}
